@@ -53,6 +53,7 @@
 
 ## 🚧 Projects
 - **Culler-v2** — Chrome extension (rebuilt off Culler v1) that watches Spotify listening in real time and flags tracks you'd probably skip in a bloated playlist using Gemini 3.5 Flash Lite
+- **Culler (v1)** — local agentic engine that predicts which playlist tracks I'd skip, using Qwen3 8B running locally, Spotify + Last.fm data, and a self-calibrating rule engine backed by SQLite
 - **Paddock Scout** — F1 data analysis with LLM integration, deployed live (React frontend on Vercel, backend on Render)
 - **WFM Advisor** — LangGraph agent generating Warframe Market trading recommendations
 
