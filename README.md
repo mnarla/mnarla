@@ -47,8 +47,8 @@
 - Agentic AI Fellow @ **Break Through Tech** *(Jan 2027 – Present)* — 16-week program building, evaluating, and deploying AI agents (LangGraph, LangChain, RAG, tool calling)
 - Consultant @ **Gesher Group Consulting** *(Oct 2026 – Present)* — consulting for local businesses and companies
 - Engineer Intern @ **Product Management at UCSC** *(Oct 2026 – Present)* — building software for the club's technical projects
-- Agentic AI Engineer Intern @ **IDXExchange** *(Sep 2026 – Dec 2026)*
-- Software Engineer Intern @ **REC (My Recommendation)** *(Jun 2026 – Present)* — Ruby on Rails
+- Agentic AI Engineer Intern @ **IDXExchange** *(Sep 2026 – Dec 2026)* — built multi-agent orchestration with OpenClaw, semantic RAG, and tool calling across 667K+ MLS records
+- Software Engineer Intern @ **REC (My Recommendation)** *(Jun 2026 – Present)* — Ruby on Rails & Flutter
 - Auditor->Researcher / LLM Logic Researcher @ **UCSC AIEA Lab** *(Mar 2026 – Present)* — multi-node LangGraph pipelines, neurosymbolic reasoning (LangChain, Prolog/Janus, PyTorch, Kubernetes on Nautilus)
 - Built **Culler-v2** - A Chrome extension that is rebuilt off **Culler-v1** to watch your Spotify listening in real time and flags tracks you'd probably skip in a bloated playlist using Gemini 3.5 Flash Lite 
 - Built **Culler** — Messed around with a local agentic engine that predicts which playlist tracks I'd skip, using Qwen3 8B running locally, Spotify + Last.fm data, and a self-calibrating rule engine backed by SQLite
