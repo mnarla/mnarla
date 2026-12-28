@@ -44,6 +44,9 @@
 ---
 
 ## 🔭 What I'm up to
+- Agentic AI Fellow @ **Break Through Tech** — 16-week program building, evaluating, and deploying AI agents (LangGraph, LangChain, RAG, tool calling)
+- Consultant @ **Gesher Group Consulting** — consulting for local businesses and companies
+- Engineer Intern @ **Product Management at UCSC** — building software for the club's technical projects
 - Agentic AI Engineer Intern @ **IDXExchange** 
 - App Development Intern @ **REC (My Recommendation)** — Ruby on Rails 
 - Auditor->Researcher / LLM Logic Researcher @ **UCSC AIEA Lab** — multi-node LangGraph pipelines, neurosymbolic reasoning (LangChain, Prolog/Janus, PyTorch, Kubernetes on Nautilus)
